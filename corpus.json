@@ -1,0 +1,21 @@
+{
+ "corpus": "it/marche/acts",
+ "path": "italy/marche/acts",
+ "acts": 1180,
+ "future_branch": "futuro",
+ "publisher": "Consiglio regionale delle Marche, Banca dati delle leggi e dei regolamenti regionali",
+ "name": "Marche",
+ "code": "IT-57",
+ "language": "it",
+ "coverage": "1180 acts, 1180 dated versions from 2026-10-30 to 2026-11-02; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-10-30",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Consiglio regionale delle Marche, Banca dati delle leggi e dei regolamenti regionali.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+ }
+}
